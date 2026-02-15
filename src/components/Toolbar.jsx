@@ -5,7 +5,7 @@ function Toolbar({
 }) {
   return (
     <div className="toolbar">
-      <span className="toolbar-title">Image Annotator</span>
+      <span className="toolbar-title">Splicer</span>
 
       <div className="toolbar-divider" />
 
